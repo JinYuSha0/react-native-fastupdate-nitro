@@ -14,5 +14,7 @@ class NitroFastupdateNitroPackage : TurboReactPackage() {
         init {
             NitroFastupdateNitroOnLoad.initializeNative()
         }
+
+        @JvmStatic external fun testAdd(a: Double, b: Double): Double
     }
 }
